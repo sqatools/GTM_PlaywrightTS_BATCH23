@@ -119,7 +119,10 @@ console.log ("-------------Non Primitive Data Type------------------")
 
 
 //1.Array Data type :
-// Array us a mutable data type It can be modified 
+/* Array us a mutable data type It can be modified any point of time
+   Array can contain any time of value
+   Array folloes positive or negative indexing , like string
+   Array store values in square bracket */
 
 
 var arr1 = [6,8, 'Hello', [7.8,2], true, {a:123}, null,undefined, 8]
