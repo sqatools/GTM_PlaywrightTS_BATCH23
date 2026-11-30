@@ -124,10 +124,6 @@ console.log ("-------------Non Primitive Data Type------------------")
    Array folloes positive or negative indexing , like string
    Array store values in square bracket */
 
-       //   0  1   2        3          4      5       6    7           8
-Var arr1 = [6, 8, 'hello', [7, 8, 2] , true, {a:123}, null, undefined, 8]
-
-        // -9 -8  -7      -6       -5    -4       -3   -2        -1
 
 //          0  1   2       3           4    5         6      7         8
 var arr1 = [6, 8, 'Hello', [7, 8, 2], true, {a: 123}, null, undefined, 8]
@@ -136,3 +132,77 @@ var arr1 = [6, 8, 'Hello', [7, 8, 2], true, {a: 123}, null, undefined, 8]
 console.log(arr1[2]) // Hello
 console.log(arr1[3]) // [ 7, 8, 2 ]
 console.log(arr1[3][1], arr1[4]) // 8 true
+
+var arr2 = [5, 6, 7]
+arr2.push (200)
+console.log (arr2)
+
+console.log ("----------------------------------------------------")
+
+//2. Object Data type :
+/* An Object can store a values in Key-Value pair
+   Object can contain only unique keys. Duplicate keys are not allowed
+   Object does not follow indexing
+   Object can store Duplicate values
+*/
+
+var UserDatails = {
+  UserName :  "VaishaliPatil" ,
+  EmailAddress : "abc123@gmail.com" ,
+  Address : "Abc town CA (United State)" ,
+  PhoneNo : 1235557668
+}
+
+console.log(UserDatails)
+
+//Data from object using key
+console.log (UserDatails ["UserName"])
+
+// Add new key data object
+UserDatails.Name = "Avinash"
+console.log (UserDatails)
+
+UserDatails.City = "London"
+console.log (UserDatails)
+
+
+
+console.log ("----------------------------------------------------")
+
+
+//3. Set Data type :
+/* A Set is one of the Data type that store only Unique value
+   Duplicate values are not allow in set and it does not follow the indexing
+   It does not store values in the key-values format but only maintained the Unique Data
+*/ 
+
+var arr3 = [7, 8, 9 ,4, 0, 8, 9 ,5, 4, 1, 4 , 3]
+var set1 = new Set (arr3)
+console.log (set1) // Set(8) { 7, 8, 9, 4, 0, 5, 1, 3 }
+
+
+console.log ("----------------------------------------------------")
+
+//4. Function Data type 
+/* Function is block of code that we write in a function, You can call any number of time */
+
+function greeting() {
+ 
+   console.log ("Hello Welcome to the learning of Java Script")
+
+}
+greeting ()
+greeting ()
+greeting ()
+
+function addtion(n1, n2) {
+
+   console.log("Addtion :" , n1+n2)
+}
+
+addtion(49, 80) //129
+addtion(556, 8889) //9445
+
+console.log ("----------------------------------------------------")
+
+
