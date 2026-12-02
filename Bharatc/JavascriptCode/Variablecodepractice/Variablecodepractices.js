@@ -1,0 +1,128 @@
+/*1. Declare and print variablesBeginner
+Declare a variable testerName with your name and a variable experienceYears 
+with a number, then print both.*/
+
+var testerName="bharat chavan"
+var experienceYears=4.4
+
+console.log("testerName is:", testerName);
+console.log("Data type of testerName:", typeof testerName);
+
+console.log("experienceYears is ", experienceYears)
+console.log("experienceYears data type is :-",typeof experienceYears)
+
+/*
+2. Reassign a let variableBeginner
+Create browser with the value 'chromium', print it, change it to 'firefox' and 
+print it again.
+
+*/
+
+let browser="chromium"
+console.log("the browser value is:-",browser)
+
+browser="firefox"
+console.log("After resign the value is:-",browser)
+
+/*
+3. Constants cannot be reassignedBeginner
+Store a base URL in a const, then try to reassign it inside 
+try/catch and print the error message.
+
+*/
+const url="https://sqatools.in/javascript-variables-practice-programs/"
+
+try{
+url="https://sqatools.in/javascript-variables-practice-programs/"
+
+}
+catch(error){
+
+console.log("error")
+}
+
+console.log(url)
+
+
+/*
+ Swap two variables with a temporary variableBeginner
+Swap the values of a = 10 and b = 20 using a third variable 
+and print them before and after.
+
+*/
+var a=10
+var b=20
+//var c
+console.log("befor",a,b)
+a=a+b
+b=a-b
+a=a-b
+
+console.log("after",a,b)
+
+
+
+let first = 'login';
+let second = 'logout';
+
+let a4
+a4=first
+first=second
+second=a4
+
+console.log(first)
+console.log(second)    
+
+/*
+8. Build a message with a template literalBeginner
+Use variables user = 'qa_admin' and role = 'Admin' to print Logged in as qa_admin (Admin).
+*/
+
+var a='qa_admin'
+var b='Admin'
+
+console.log("loggend in "+" "+ a,b)
+
+//console.log("loggend in  a,b)
+//find the factorial of 5
+//I need to reverse the word
+var s="bharata bhagea chavan"
+
+
+//Find the logest word in string
+
+var s="bhasdfsft bhagawan chavanf"
+
+var d=s.split(" ");
+
+var logest=""
+var secondlogest=""
+
+for(var chr of d){
+
+    if(chr.length>logest.length){
+
+        secondlogest=logest
+        logest=chr;
+    }else if(chr.length>secondlogest.length  )
+
+        secondlogest=chr
+}
+    console.log(logest)
+    console.log(secondlogest)
+
+    //count the charectore in specific string
+
+    var s="bhbarat"
+    var target='b'
+
+    var count=0;
+
+    for(var chr of s){
+
+        if(chr==target){
+
+            count++
+        }
+    }
+console.log(count)
