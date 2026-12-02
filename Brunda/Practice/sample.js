@@ -318,3 +318,68 @@ for(var chr of s11)
     }
     console.log(chr)
 }
+
+// Strings
+var S1 = "Hello we are learning JavaScript"
+console.log(S1, typeof S1)
+
+var S2 = "JavaScript"
+console.log(S2[5])
+
+//loop for strings
+for(var chr of S2)
+{
+    console.log(S2)
+}
+
+// Convert to uppercase and lowercase
+var S3 = "Learning java Script"
+console.log("Lowercase Results", S3.toLowerCase())
+console.log("Uppercase Results", S3.toUpperCase())
+
+//Includes method
+var S4 = "Learning JavaScript"
+console.log(S4.includes('ing'))
+console.log(S4.includes('sharp'))
+
+//Removing duplicates
+var S7="India is the best cricket team."
+var output=""
+for(var chr of S7)
+{
+    if(!outout.includes(chr))
+    {
+        output = output+chr
+    }
+}
+console.log(output)
+
+
+// Write a program to count charcher count in string
+var str1 = "Hello we are Learning JavaScript"
+
+
+// 2. write a program to remove duplicate words from given string.
+//var str2 = "Ram Shyam Rahul Ravi Ram Ravi Rahul"
+//output = "Ram Shyam Rahul Ravi"
+
+var str2 =  "Ram Shyam Rahul Ravi Ram Ravi Rahul"
+var result = ""
+for(var chr of str2){
+if(!result.includes(chr))
+{
+    result = result+chr
+}
+console.log("Result :", result)
+}
+
+var str2 =  "Ram Shyam Rahul Ravi Ram Ravi Rahul"
+var result = ""
+str2.split()
+
+//write a program to server name from given url
+
+//url = "https://www.facebook.com"
+//output : facebook.com
+
+var url = "https://www.facebook.com"
