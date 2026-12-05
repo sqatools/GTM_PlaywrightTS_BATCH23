@@ -32,24 +32,3 @@ for(var word of word_array) { //
 
 console.log("Longest word :", long_word)
 console.log("second longest word :", sec_word)
-
-
-// Write a program to get even number from array
-var arr1 = [40, 50, 62, 76, 43]
-for(var word of arr1)
-{
-    if(word%2==0)
-    {
-        console.log("Even number", word)
-    }
-        
-}
-
-
-//Program to get square of all number
-var arr2 = [40, 50, 62, 76, 43]
-var result
-for(var word2 of arr2){
-    result = word2 * word2
-    console.log("Square", result)
-}

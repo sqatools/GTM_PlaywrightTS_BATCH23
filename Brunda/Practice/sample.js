@@ -370,16 +370,37 @@ if(!result.includes(chr))
 {
     result = result+chr
 }
-console.log("Result :", result)
+console.log("Result :",  result)
 }
 
 var str2 =  "Ram Shyam Rahul Ravi Ram Ravi Rahul"
-var result = ""
-str2.split()
+var result = " "
+var str8 = str2.split(" ")
+console.log(str8)
+for(var str9 of str8){
+    {
+        if(!result.includes(str9))
+            result = result + str9
+    }
+    
+}
+console.log("Result: ",  result)
+
 
 //write a program to server name from given url
 
 //url = "https://www.facebook.com"
 //output : facebook.com
 
-var url = "https://www.facebook.com"
+// var url = "https://www.facebook.com"
+
+console.log("It's a ready")
+console.log('she said "Pass"')
+console.log("she said \"Pass\"")
+console.log("Line 1\nLine 2")
+console.log("col1 \t col2")
+console.log("C:\\tests\\login.spec.js")
+
+const word = "Java selenium"
+console.log(word.length)
+console.log(word[2], word[5], word[word.length -4])
