@@ -1,0 +1,37 @@
+
+// There are two types of data types in javascripts
+
+// 1. Primitive data types
+// 2. Non-primitive data types
+
+
+// //1. Primitive data types:
+// 1. Number: we can store the number data in this data type both int or Float.
+//example: 
+
+var num=90
+var num2=52.56
+var num3=659.5
+console.log(num, num2, num3)
+// 2. String: anything enclosed with double or single quote we can consider as a String.
+
+//Example
+
+var s1="asd"
+var s2='sahdsjdh'
+var s3='h'
+var s4="h"
+
+console.log("s1", typeof s1)
+console.log("s2: ", typeof s2)
+console.log("s3: ", typeof s3)
+console.log("s4: ", typeof s4)
+// 3. Undefined: if variable decleared but not initialized and we try to print then we will get undefined output.
+
+ 
+var a
+console.log("output value of a: ", a)
+// 4. Null
+// 5. Boolean
+// 6. Bigint
+
