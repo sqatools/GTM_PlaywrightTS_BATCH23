@@ -126,3 +126,27 @@ for(var chr of d){
         }
     }
 console.log(count)
+
+                                                    1
+var v6="bharat"//need to print ara
+console.log(v6.slice(2,5))
+
+//print just last 2 digit
+console.log(v6.slice(5))
+
+
+
+//count the vovels in given string
+var s="bharta bhgwan chavan"
+
+var count =0
+
+for(var chr of s){
+
+    if(chr=='a'||chr=='e'||chr=='i'||chr=='o'||chr=='u'){
+
+        count++
+    }
+}
+console.log("the given string vovels are :-". count)
+
