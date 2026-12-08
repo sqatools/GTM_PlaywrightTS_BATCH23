@@ -104,3 +104,91 @@ var arr5 = [50, 67, 78, 23, 88, 90]
 // Add three more values in the bginning, but don't delete anything.
 arr5.splice(0, 0, 60, 70, 80) 
 console.log("Arrat3 :", arr5)
+
+
+// Write a program to get even numbers from an array. 
+var arr1 = [40, 50, 62, 76, 43]
+
+// Write a program to get square of all the numbers from an array. 
+var arr1 = [40, 50, 62, 76, 43, ]
+
+console.log("---------------------------------------")
+// includes method : return true if the value is available in the target array. 
+var arr2 = [6, 8, 55, 77, 8]
+console.log("Array value 55 :", arr2.includes(55)) // true
+console.log("Array value 100 :", arr2.includes(100)) // false
+
+console.log("--------------join method -----------------")
+// this method help us to join the array values into string.
+var arr3 = ['Hello', 'we', 'are', 'Learning', 'JavaScript', 'Programming']
+
+var result = arr3.join(" ")
+console.log("result :", result) // Hello we are Learning JavaScript Programming
+
+console.log("----------------sorting to the array values ------------------")
+
+var arr4 = [6, 7, 1, 8, 2, 9, 3, 5]
+arr4.sort((a, b) => a-b)
+console.log("sorted array in ascending order:", arr4)
+/*
+//  [
+  1, 2, 3, 5,
+  6, 7, 8, 9
+]
+*/
+// sorting of array in descending order.
+arr4.sort((x, y) => y - x)
+console.log("sorted array in descending  :", arr4)
+/*
+
+[
+  9, 8, 7, 6,
+  5, 3, 2, 1
+]
+
+*/
+
+console.log("----------------reverse the array values ------------------")
+// The method will help us to reverse the array values. 
+var arr5 = [5, 7, 9, 2, 3, 1, 22, 55]
+arr5.reverse()
+
+console.log("reverse output :", arr5)
+/* [
+  55, 22, 1, 3,
+   2,  9, 7, 5
+] */
+
+
+var arr6 = ['Hello', 'Apple', 'Mango', 'Banna', 'WaterMelon']
+arr6.reverse()
+console.log("reverse output :", arr6) // [ 'WaterMelon', 'Banna', 'Mango', 'Apple', 'Hello' ]
+
+
+console.log("------------------------")
+//slice method : slice method helps us to get the subarray out of a big array. 
+var arr7 = [ 'WaterMelon', 'Banna', 'Mango', 'Apple', 'Hello']
+var result7 = arr7.slice(1, 4)
+console.log("result7 :", result7) // [ 'Banna', 'Mango', 'Apple' ]
+
+
+console.log("------------- Map -----------")
+// The `map` function applies to another function. It calls and updates the array value. 
+var arr8 = [6, 8, 9, 11, 55, 88, 33, 11]
+var result = arr8.map((a)=>a*2)
+console.log("updated result :", result)
+
+console.log("------------- Filter -----------")
+// Filter function that helps us to filter out the values from an array 
+
+var FilterResult = arr8.filter((a) => a%2 == 0)
+console.log("Filter result :", FilterResult) // [ 6, 8, 88 ]
+
+
+console.log("------------- Reduce -----------")
+// Use a function to help us generate one single output. 
+// For example, add all the values of the array. , or multiplication of all the values of the array 
+var arrA = [5, 6, 7, 8, 10, 12]
+// arr.reduce((accumulator, nex_item))
+var result = arrA.reduce((p, q) => p+q)
+console.log("result :", result) // result : 48
