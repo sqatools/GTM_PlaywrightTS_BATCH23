@@ -150,3 +150,40 @@ for(var chr of s){
 }
 console.log("the given string vovels are :-". count)
 
+//wp keep positve value from first and negative value from end
+
+var a = [10, -2, 34, -45, 5, 6];
+
+for (var i = 0; i < a.length; i++) {
+
+    for (var j = i + 1; j < a.length; j++) {
+
+        if (a[i] < 0 && a[j] >= 0) {
+
+            var temp = a[i];
+            a[i] = a[j];
+            a[j] = temp;
+        }
+    }
+}
+
+console.log(a);
+
+//Find the value get the 2nd max value from the arrays
+
+var arr=[10,20,30,50]
+
+var max=arr[0]
+var secondmax=arr[0]
+
+for(var chr of arr ){
+
+    if(chr>max){
+        secondmax=max
+        max=chr
+    }
+    else if(chr>secondmax && chr <max)
+        secondmax=chr
+}
+console.log(secondmax)
+

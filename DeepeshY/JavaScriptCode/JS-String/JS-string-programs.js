@@ -32,3 +32,16 @@ for(var word of word_array) { //
 
 console.log("Longest word :", long_word)
 console.log("second longest word :", sec_word)
+
+
+// 1. Vowels Character count from the given string 
+var str1 = "Hello we are Learning JavaScript"
+
+// 2. write a program to remove duplicate words from given string.
+// var str2 = "Ram Shyam Rahul Ravi Ram Ravi Rahul"
+//output = "Ram Shyam Rahul Ravi"
+
+// 3. write a program to server name from given url
+
+url = "https://www.facebook.com"
+//output : facebook.com
