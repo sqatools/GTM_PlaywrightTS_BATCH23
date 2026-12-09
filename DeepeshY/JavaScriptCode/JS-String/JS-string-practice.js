@@ -8,8 +8,9 @@ console.log(s1, ":", typeof s1)
 
 var s2 = "JavaScript"
 
-/* 0  1  2 3 4  5 6  7  8   9
-   J  a  v a S  c r  i  p   t
+/* 0  1  2  3  4  5 6  7  8   9
+   J  a  v  a  S  c r  i  p   t
+  -10-9 -8 -7 -6 -5-4 -3  -2  -1
 */
 console.log(s2[2]) // v
 
@@ -95,3 +96,47 @@ console.log("Output :", output)
 var s11 = "Program to convert all the words in uppercase whose length is even."
 var vowels = "aeiouAEIOU"
 var count = 0
+
+console.log("------------- Replace String -------------")
+// The method helps to replace one word with another. 
+var str1 = "JavaScript We are learning JavaScript."
+// Here, we will use the first method: `replace`. 
+console.log("output :", str1.replace("JavaScript", "Python")) // Python We are learning JavaScript.
+// Will remove only the first occurrence of the word. 
+
+// So, replace all. This method will replace all the occurrences of the `JavaScript` word with any other word. 
+console.log("output :", str1.replaceAll("JavaScript", "C++"))
+// C++ We are learning C++.
+
+console.log("---------slice of the string-------")
+// slice(start , end) : the `slice` method output will include the start index value and exclude the end index value. 
+
+
+var UserID = "User-RO-56-PUNE-DEV"
+console.log("Output1 :", UserID.slice(0, 4)) // User
+console.log("output2 :", UserID.slice(11, 15)) // PUNE
+// We don't provide the end index value. 
+// The output will contain the end of the index, the end of the string, as output. 
+console.log("output3 :", UserID.slice(-3)) // DEV
+
+console.log("output4 :", UserID.slice(1, -1)) // ser-RO-56-PUNE-DE
+
+console.log("output5 :", UserID.slice(0)) // User-RO-56-PUNE-DEV
+
+console.log("length of string :", UserID.length)
+console.log("---------------########################-----------------------")
+// trip method : method: remove trailing spaces from the given string. It means the spaces from the beginning and ending of the string. 
+
+var strA = "  Learning Java Script      "
+console.log(strA.trimStart()) // it will remove the space from the start of the string. 
+console.log(strA.trimEnd()) // it will remove the space from the end of the string. 
+console.log(strA.trim()) // it will remove spaces, including trailing spaces, from both sides. 
+
+console.log("---------------------------")
+var str1A = "Hello Good Morning"
+console.log("Index of G :", str1A.indexOf('G')) // Index of G : 6
+console.log("Index of l :", str1A.indexOf('l')) // Index of l : 2
+
+
+
+
