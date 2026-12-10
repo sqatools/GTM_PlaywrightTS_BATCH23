@@ -149,6 +149,10 @@ console.log(outputProgram)
 
 //1. write a program to Create an object from the given string. 
 var str2 = "Hello, we are learning JavaScript programming fundamentals. "
+/*
+1. split the words with space
+2. apply loop array to get each word.
+3. get length of word and store as value, word as key,
 
 /*
 output = {'Hello': 7,
