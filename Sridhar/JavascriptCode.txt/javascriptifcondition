@@ -1,0 +1,81 @@
+/*
+if (condition){
+if 
+}else{
+    else block
+    }
+*/
+
+var a=10;
+var b=20;
+if (a == b){
+    console.log("a is equal to b", a, b);
+}else{
+    console.log("a is not equal to b", a, b);
+}
+
+var x= 10;
+var y= "10";
+
+if (x == y){
+    console.log("x is equal to y", x, y);
+}if (x === y){
+    console.log("x is equal to y in datatype", x, y);
+}else{ 
+    console.log("x is not equal to y in datatype", x, y);
+ }
+
+ var p=31;
+ if (p%2 == 0){
+    console.log("p is even number", p);
+ }else {
+    console.log("p is odd number", p);
+ }
+
+ var q=30;
+ if (q%2 == 0 && q%5 == 0){
+    console.log("q is divisible by both 2 and 5", q);
+ }else {
+    console.log("q is not divisible by both 2 and 5", q);
+ }
+
+ var r=21;
+ if (r%7 == 0 || r%11 == 0){
+    console.log("r is divisible by either 7 or 11", r);
+ }else {
+    console.log("r is not divisible by either 7 or 11", r);
+ }
+
+ //bigger number among 3 numbers
+
+ //nested if condition  
+ var round1 = 'pass';
+ var round2 = 'pass';
+ var round3 = 'fail';
+
+ if (round1 == 'pass'){
+    console.log("Round 1 is passed");
+    if (round2 == 'pass'){
+        console.log("Round 2 is passed");
+        if (round3 == 'pass'){
+            console.log("Round 3 is passed");
+        }else{
+            console.log("Round 3 is failed");
+        }
+    }else{
+        console.log("Round 2 is failed");
+    }
+        }
+ else{
+    console.log("Round 1 is failed");
+ }
+
+
+//ternary operator
+var num = 11;
+result = (num%2 == 0) ? "Even number" : "Odd number";
+console.log("Result is: " + result);
+
+var num1 = 20;
+console.log("Result is: " + ((num1%2 == 0) ? "Even number" : "Odd number"));
+

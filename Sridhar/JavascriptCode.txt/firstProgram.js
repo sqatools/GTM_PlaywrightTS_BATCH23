@@ -22,9 +22,9 @@ console.log("Value of p is: " + p)
 var p=30;
 console.log("Value of p is: " + p)
 
-let q=10;
-console.log("Value of q is: " + q)
-q=20;
+let q1=10;
+console.log("Value of q1 is: " + q1)
+q1=20;
 console.log("Value of q is: " + q) 
 
 const r=10;
@@ -214,10 +214,80 @@ TRUE || FALSE = TRUE
 FALSE || TRUE = TRUE
 FALSE || FALSE = FALSE
 */
-
+Console.log("---AND Operator---")
 var a = 20;
 var b = 30;
 var c = 40;
 
+//true && true = true
+console.log("Is a less than b and b less than c? " + (a < b && b < c))
 //TRUE && FALSE = FALSE
 console.log("Is a less than b and b Greater than c? " + (a < b && b > c))
+//false && true = true
+console.log("Is a greater than b and b Greater than c? " + (a > b && b > c))
+//false && false = false
+console.log("Is a greater than b and b greater than c? " + (a > b && b > c))
+
+Console.log("---OR Operator---")
+var a = 20;
+var b = 30;
+var c = 40;
+//true || true = true
+console.log("Is a less than b or b less than c? " + (a < b || b < c))
+//true || false = true
+console.log("Is a less than b or b Greater than c? " + (a < b || b > c))
+//false || true = true
+console.log("Is a greater than b or b less than c? " + (a > b || b < c))
+//false || false = false
+console.log("Is a greater than b or b greater than c? " + (a > b || b > c))
+
+// post increment, decrement operators
+var p = 5;
+console.log("Value of pis: " + p)
+p++;
+console.log("Value of p after increment is: " + p)  
+
+var q = 10;
+console.log("Value of q is: " + q)
+q--;
+console.log("Value of q after decrement is: " + q)
+
+//post-increment, decrement operators
+var r1 = 15;
+console.log("post increment: " + r1++)//15
+console.log("Value of r1 after increment is: " + r1)//16
+
+var r1 = 20;
+console.log("post decrement: ", r1--)//20
+console.log("Value of r1 after decrement is: " + r1)//19
+
+//pre increment, decrement operators
+var r1 = 25;
+console.log("pre increment: ", ++r1) //26
+console.log("Value of r1 after increment is: " + r1) //26
+
+var r1 = 30;
+console.log("pre decrement: ", --r1) //29
+console.log("Value of r1 after decrement is: " + r1) //29
+
+//for loop
+for (var i = 1; i <= 5; i++) {
+    console.log("Value of i is: " + i)
+}   
+
+ //factorial
+ var num = 5;
+ var factorial = 1;
+ for (var i = 1; i <= num; i++) {
+     factorial = factorial * i;
+ }  
+ console.log("Factorial of " + num + " is: " + factorial)
+
+ //check the number which is divisible by 3 and 5
+ for (var i = 1; i <= 100; i++) {
+     if (i % 3 == 0 && i % 5 == 0) {
+         console.log(i + " is divisible by both 3 and 5")
+     }
+ }
+
+  
