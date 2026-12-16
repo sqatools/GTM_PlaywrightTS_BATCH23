@@ -404,3 +404,78 @@ console.log("C:\\tests\\login.spec.js")
 const word = "Java selenium"
 console.log(word.length)
 console.log(word[2], word[5], word[word.length -4])
+
+//Program to get all positivenumber at the beginning of the array and negetive number at the 
+//end of the array
+var arrC=[5, -7, 8, -9, 1, -3, 4]
+var positiveNumbers = []
+var negativeNumbers = []
+for (const result2 of arrC)
+{
+    if(result2 < 0)
+    {
+        negativeNumbers.push(result2)
+    }
+    else
+    {
+        positiveNumbers.push(result2)
+    }
+}
+arrC = positiveNumbers.concat(negativeNumbers)
+console.log("Result:", arrC)
+
+//Program to get second max value from array
+var arrD=[5,7,8,33,55,77,22,55]
+var max=""
+var sec_max=""
+var max_array = arrD.split("")
+for(var marray of max_array)
+{
+    if(marray>max)
+    {
+        sec_max=max
+        max=marray
+    }else if(marray>sec_max && marray<max)
+    {
+        sec_max=marray
+    }
+}
+console.log("Longest word :", max)
+console.log("second longest word :", sec_max)
+
+
+// Program to create an object from the given string
+var str2 = "Hello we are learning Javascript programming fundamentals"
+var str3=str2.split("")
+var output = ""
+for(var str4 of str3)
+{
+    output = str4.length
+}
+console.log(output)
+
+//Program
+let st="Hello"
+st="World"
+console.log(st)
+
+st[0]="S"
+console.log(st)
+
+//Write a program to username and password provided by user. It is a valid user or not
+/* username="admin"
+password="admin123"
+url="https://www.google.com/" */
+
+const id = "ORD-2026-000451";
+console.log(id.slice(5,8))
+console.log(id.substring(4,7))
+
+console.log(id.slice(-5,-2))
+console.log(id.slice(8,4))
+console.log(id.substring(8,4))
+
+//Program
+const email= "asha.rao@sqatools.in"
+const at=email.indexOf("@")
+console.log(email.slice(0,at), "|", email.slice(at+1))
