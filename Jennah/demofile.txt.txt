@@ -1,5 +1,10 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 Goodmorning, hope u r doing good from person 2
 =======
 Goodmorning , how r u from person 1
 >>>>>>> cccb090 ( added new file)
+=======
+Goodmorning, hope u r doing good from person 1 and 2 
+
+>>>>>>> aacaea8e84d5b47746f2da7d1a6d74ed9c4cc3c5
