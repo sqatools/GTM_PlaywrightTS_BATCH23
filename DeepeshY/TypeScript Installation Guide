@@ -26,6 +26,5 @@ console.log("Hello worlds")
 7. install ts-node on your system
   -> npm install -D ts-node typescript @types/node
 
-
 8. execute your firstprogram.ts file with below command
   -> node firstprogram.ts
