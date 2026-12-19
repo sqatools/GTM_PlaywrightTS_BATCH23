@@ -38,3 +38,48 @@ console.log("Updated array :",d);
 d.splice(0,1);
 console.log("Updated array :",d);
 
+console.log("------------------")
+//include method return true if the value is avaiable in target array
+var arr21=[12,34,45,67];
+console.log("Arrays value 67:",arr21.includes(67));
+console.log("arrays value 100 :",arr21.includes(100));
+console.log("-----join method------")
+//this method help join array value in string
+var arr22=['Lokesh','Bhaskar','Tayade']
+var result= arr22.join(" ")
+console.log("Result :",result)
+
+console.log("-------SortingtoArray-----")
+var arr23=[6,7,8,4,3,1,2]
+arr23.sort((a,b)=>a-b)
+console.log("SortingArray in Asending order :",arr23)
+arr23.sort((a,b)=>b-a)
+console.log("SortingArray in Dsending order :",arr23)
+console.log("-------Reverse Array-----")
+var arr24=[1,2,3,4,5,6]
+arr24.reverse()
+console.log("Arrays in reverse :",arr24)
+var arr25=['Lokesh','Bhaskar','Tayade'];
+arr25.reverse()
+console.log("Arrays in reverse :",arr25)
+
+console.log("-----slice Method------")
+var arr26 = [ 'WaterMelon', 'Banna', 'Mango', 'Apple', 'Hello']
+var sort=arr26.slice(1,4)
+console.log(" slice method :",sort)
+
+console.log("-------map----")
+var arr27=[12,22,34,5,10]
+var mul=arr27.map((a)=>a*2)
+console.log("Multiplication of MAP :",mul)
+
+console.log("-------filter----")
+var mul=arr27.filter((a)=>a%2==0)
+console.log("Filter methods :",mul)
+
+console.log("-------Reduce----")
+//ading or mutliplication value of array soar into single element
+var arr28=[12,34,21,22,45]
+var red=arr28.reduce((a,b)=>a/
+b)
+console.log("Reduce method :",red)
