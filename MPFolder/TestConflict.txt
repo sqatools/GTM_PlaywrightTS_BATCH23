@@ -1,1 +1,1 @@
-P1, Stage: Learning GitHub fundamentals and Multibranching and Resolve Conflict
+P1, P2 Stage: Learning GitHub fundamentals and Multibranching and Resolve Conflict
