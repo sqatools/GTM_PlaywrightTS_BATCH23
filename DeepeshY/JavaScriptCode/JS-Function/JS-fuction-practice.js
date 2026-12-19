@@ -83,8 +83,9 @@ function Multiplication(m1, m2) {
 var result = Multiplication(30, 4)
 console.log("output :", result)
 
-console.log("-----------------------------------")
-// Write a program to get the sum of all the values from 1 to 10. 
+
+
+
 function getSum() {
     var sum = 0
     for(var i=1; i<=10; i++) {
@@ -151,6 +152,10 @@ export function CallBackFunction(n, func) {
 
 
 // second function
+
+
+
+
 function get_cube(n) {
     console.log(`Cube of ${n} :`, n**3)
 }
