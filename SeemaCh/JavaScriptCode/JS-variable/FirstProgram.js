@@ -77,7 +77,7 @@ console.log("value of c1 outside block :", c1) // var variable is accessible out
 
 //Rules for variable declaration and initialization
 
-var 1a = 100 // variable name cannot start with a number
+//var 1a = 100 // variable name cannot start with a number
 var a1 = 200 // variable name can start with a letter or underscore
 var _b = 300 // variable name can start with an underscore
 var $c = 400 // variable name can start with a dollar sign

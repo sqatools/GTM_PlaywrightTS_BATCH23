@@ -9,5 +9,24 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs"
+<<<<<<< Updated upstream
+  "type": "module",
+=======
+<<<<<<< Updated upstream
+  "type": "module",
+=======
+<<<<<<< Updated upstream
+  "type": "module",
+=======
+<<<<<<< Updated upstream
+  "type": "module",
+=======
+  "type": "commonjs",
+>>>>>>> Stashed changes
+>>>>>>> Stashed changes
+>>>>>>> Stashed changes
+>>>>>>> Stashed changes
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
 }

@@ -82,7 +82,6 @@ var bign = 68768767868768768766876786n
 console.log(bign, ":", typeof bign)
 // 68768767868768768766876786n : bigint
 
-*/
 
 // 2. Non-Primitive data types
 
@@ -95,7 +94,82 @@ They are mutable and are passed by reference.
  
 /*
 1. Object data type
-2. Array data type
-3. Set data type
-4. Function data type
 */
+/*
+1. A object can store values in key value pair.
+2. An object can contain only unique keys. dublicate keys are not allowed in an object.
+3. Objct does not follow indexing.
+4. Object can store duplicate values.
+*/
+
+var UserCredentials = {
+UserName : "Seema",
+Email : "Seemac9322@gmail.com",
+Mobile : 9850084686,
+Address: "Bangalore" }
+
+
+console.log(UserCredentials) //Data from object using keys
+console.log(UserCredentials.UserName)
+console.log(UserCredentials["Email"])
+
+//Add new key in data object
+UserCredentials.city = "Karnataka"
+console.log(UserCredentials.city)
+
+//what is key in object? Key is a unique identifier for a value in an object. 
+// It is used to access the value associated with it. In the above example, "UserName", "Email", "Mobile", and "Address" 
+// are keys in the UserCredentials object.
+
+
+//2. Array data type
+/*
+ - Array is a mutable data type. It can be modified at any point in time. 
+ - Array can contain any type of value. 
+ - Array follows positive or negative indexing, like string. 
+ - Array stores values in square brackets. 
+ */
+
+ var arr1 = [6,7,"Welcom",[1,2,3],true,{b:25},null,undefined,6]
+//         0 1 2       3        4     5      6       7        8
+//        -9 -8 -7     -6       -5    -4     -3      -2       -1
+
+console.log(arr1[2]) // Welcom
+console.log(arr1[3]) // [ 1, 2, 3 ]
+console.log(arr1[3][1], arr1[4]) // 2 true  
+
+var arr2 =[3,4,5]
+arr2.push(200) // push() method is used to add an element at the end of the array.
+console.log(arr2) // [ 3, 4, 5, 200 ]
+
+//3. Set data type
+
+// 3. Set data type. :
+//  A set is one of the data types that store only unique values. 
+// No duplicate values are allowed. It does not follow indexing. 
+// It does not store values in key-value format, but only maintains the unique data. 
+
+var arr3 = [4, 5, 4, 6, 5, 6, 7, 8, 4]
+var set1 = new Set(arr3) // Set is a built-in object that allows you to store unique values of any type, whether primitive values or object references.
+console.log(set1) // { 4, 5, 6, 7, 8 }
+
+
+//4. Function data type
+
+//A function is a block of code that we write in a function, You can call any number of times. 
+
+function greeting(){
+
+    console.log("Hello, Welcone to the javascript learning journey")
+}
+
+greeting()
+greeting() // Hello, Welcone to the javascript learning journey
+
+function addition(a,b){
+
+console.log("Addition of a and b is :", a+b)
+}
+
+addition(20,30) // Addition of a and b is : 50
+addition(50,60) // Addition of a and b is : 110
