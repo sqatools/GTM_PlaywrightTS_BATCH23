@@ -60,17 +60,67 @@ console.log(bn, " : ", typeof bn)
 console.log("\n###########################")
 // 2. Non-premitive:
 // Non-premitive data types can handle multiple values at a time, and they are mutable in nature.
-
 console.log("------------------")
 // 1. Array
+// - Array is a mutable data typeof. It can be modified at any point in time.
+// - Array can contain any type of value.
+// - Array follows positive or negative indexing, like string.
+// -Array store values in square brackets [].
+//         0   1   2        3         4      5        6     7          8
+var arr1 = [6, 8, 'Hello', [7, 8, 2], true, {a: 123}, null, undefined, 8]
+//         -9 -8   -7.      -6        -5.   -4.       -3    -2         -1
+console.log(arr1[2])
+console.log(arr1[3])
+console.log(arr1[3][1], " , ", arr1[4])
+
+var arr2 = [5, 6, 7]
+arr2.push(100)
+console.log(arr2)
 
 console.log("------------------")
 // 2. Object
+//- An object stores key-value pairs.
+//- It can store only unique keys. Duplicate keys are not allowed
+//- Object does not follow indexing.
+//- Object can store duplicate values
+var UserDetails = {
+    UserName : "Ravi",
+    Email : "ravi@example.com",
+    Phone : "9898989898",
+    Address : "Pune, Viman Nagar" 
+}
+console.log(UserDetails)
+// Get data from object using key
+console.log(UserDetails["UserName"])
+console.log(UserDetails.Email)
+
+// Add new key data to object
+UserDetails.city = "Pune"
+console.log(UserDetails)
 
 console.log("------------------")
 // 3. Set
+// Set store only unique values.
+// It does not store data in key-value format.
+// No duplicates are allowed. It does not follow indexing.
+// Set is mutable.
+var arr3 = [4, 5, 6, 5, 6, 5, 6, 7, 8, 4]
+var set1 = new Set(arr3)
+console.log(set1)
 
 console.log("------------------")
 // 4. Function
+// Function is block of code that we write in a function. We can call it any number of times.
+function greeting() {
+    console.log("Hello! Welcome to JavaScript Learning")
+}
 
+greeting()
+greeting()
+greeting()
 
+function addition(n1, n2) {
+    console.log("Addition : ", n1+n2)
+}
+addition(10, 25)
+addition(15, 25)

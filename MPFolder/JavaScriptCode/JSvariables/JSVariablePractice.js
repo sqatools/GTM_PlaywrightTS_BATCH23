@@ -99,5 +99,3 @@ console.log(Name, NAME, NAme)
 // 5. There is no specific length of a variable name. You can define any long name.
 // 6. We can follow camel case to define any variable name.
 var userName = "john123"
-
-
