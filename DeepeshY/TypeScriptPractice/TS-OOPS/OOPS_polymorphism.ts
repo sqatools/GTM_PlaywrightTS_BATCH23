@@ -51,14 +51,14 @@ class SavingAccount extends BankAccount {
         console.log("Saving Account Balance :", this.AccountBalance)
     }
 
-    // method overloading
-    Addition(n1: number, n2: number, n3: number) {
-        console.log("Addition output :", n1+n2+n3)
-    }
+    // // method overloading
+    // Addition(n1: number, n2: number, n3: number) {
+    //     console.log("Addition output :", n1+n2+n3)
+    // }
 
-    Multiplication(m1: number, m2:number) {
-        console.log("Addition output :", m1+m2)
-    }
+    // Addition(m1: number, m2:number) {
+    //     console.log("Addition output :", m1+m2)
+    // }
 
 }
 
