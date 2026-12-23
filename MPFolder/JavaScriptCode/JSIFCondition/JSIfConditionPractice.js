@@ -95,3 +95,38 @@ if(j > k && j > l) {
 } else {
     console.log("None of thenumber are bigger.")
 }
+
+
+console.log("---------------------")
+// Nested IF Condition. Write a program to check 
+var round1 = 'pass'
+var round2 = 'pass'
+var round3 = 'fail'
+if(round1 == 'pass') {
+    console.log("Congrats! First round is clear")
+    if(round2 == 'pass') {
+        console.log("Congrats! second round is clear.")
+        if(round3 == 'pass') {
+            console.log("Congrats! You are selected.")
+        } else {
+            console.log("Sorry! Failed in third round")
+        }
+    } else {
+        console.log("Sorry! you failed in second round.")
+    }
+} else {
+    console.log("Sorry! Failed in first round.")
+}
+
+
+console.log("---------------------")
+// Ternary Operator
+// var result = cndition ? true output : false output
+var num = 20
+result = num%2 == 0 ? "This is event number" : "This is odd number"
+console.log(result)
+var num = 21
+console.log(num%2 == 0 ? "This is event number" : "This is odd number")
+
+
+console.log("---------------------")
