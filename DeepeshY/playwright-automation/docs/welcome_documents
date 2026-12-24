@@ -25,3 +25,15 @@ We suggest that you begin by typing:
 And check out the following files:
   - .\tests\example.spec.ts - Example end-to-end test
   - .\playwright.config.ts - Playwright Test configuration
+
+# command to know supported browser
+-> npx playwright install --help
+
+# execute test cases with specific number of workers
+-> npx playwright test --project=chromium --workers=1 --headed
+
+# command to show report 
+-> npx playwright show-report
+
+# command to execute with specific browser
+-> npx playwright test --project=chromium --workers=1 --headed
