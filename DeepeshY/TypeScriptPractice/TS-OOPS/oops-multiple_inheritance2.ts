@@ -38,6 +38,7 @@ class CurrentAccount implements SavingAccount, BankAccount {
     constructor(balance: number) {
         this.balance = balance
     }
+    
 
     SimpleInterest(amount: number, rate: number, time: number): void {
         var SI = (amount*rate*time)/100

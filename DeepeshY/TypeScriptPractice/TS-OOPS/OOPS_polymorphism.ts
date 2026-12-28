@@ -6,7 +6,7 @@
 
 2. Method overloading : when one class has two methods with the same name but different parameters,
  then this concept is called method overloading. But in TypeScript, 
- overloading is not supported because the duplicate method name is not allowed. 
+ overloading is not supported because the dcuplicate method name is not allowed. 
 
 */
 

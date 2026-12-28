@@ -23,5 +23,21 @@ constructor(AccNumber1: number, AccBalance1: number, owner: string, branch: stri
     super(AccNumber1,AccBalance1,owner,branch)
 
 }
+Deposite(amount:number){
+this.AccountBalance+=amount
+console.log("Amount credited :",amount)
+
+}
+Withdrawal(amount:number){
+this.AccountBalance-=amount
+console.log("Account debited :",amount)
+const SavingAcc = new SavingAccount(7878789797, 10000, 'Rahul', "BOI Mumbai, BKC")
+console.log("Public variable :", SavingAcc.AccountHolderName)
+console.log("Read only variable :", SavingAcc.BranchName)
+
+
+
+
+}
 
 }

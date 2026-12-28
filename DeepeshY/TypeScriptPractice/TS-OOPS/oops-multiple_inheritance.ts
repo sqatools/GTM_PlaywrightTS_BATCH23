@@ -8,7 +8,8 @@
 3. Multiple inheritance : when a class can inherit properties from multiple classes, it is called multiple inheritance.
            class A ->  class B , interface C -> class B
 
-4. Hierarchical inheritance : when multiple classes inherit properties from a single class, it is called hierarchical inheritance.
+4. Hierarchical inherit
+ance : when multiple classes inherit properties from a single class, it is called hierarchical inheritance.
          class A (parent) -> class B (child1) , class A(parent) -> class C(child2)
 */
 // interface : in the interface, we declare all the methods and variables, but we don't implement them. 
