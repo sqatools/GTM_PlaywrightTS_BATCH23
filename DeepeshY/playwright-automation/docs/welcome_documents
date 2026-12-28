@@ -14,8 +14,10 @@ Inside that directory, you can run several commands:
 
   npx playwright test --debug
     Runs the tests in debug mode.
-
-  npx playwright codegen
+    -> npx playwright test  playwright_codegen.spec.ts --debug
+  
+  # to record the test cases that we can execute in automation 
+  -> npx playwright codegen
     Auto generate tests with Codegen.
 
 We suggest that you begin by typing:
