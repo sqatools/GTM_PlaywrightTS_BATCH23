@@ -1,0 +1,7 @@
+{
+  "code-runner.executorMap": {
+    "typescript": "npm --prefix \"$dir\" exec -- ts-node \"$fullFileName\""
+  },
+  "code-runner.runInTerminal": true,
+  "code-runner.saveFileBeforeRun": true
+}
