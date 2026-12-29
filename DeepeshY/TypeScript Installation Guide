@@ -1,0 +1,30 @@
+1. Create a folder with the name TypeScriptPractice 
+2. Open folder in terminal with integrated terminal 
+3. Initialize the project using `npm init -y` 
+4. install TypeScript execution tool 
+   `npm install -D typescript @types/node tsx`
+
+   5. npx tsc --init
+   6. create a file with name :  tsconfig.json
+
+   {
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true
+  }
+}
+
+Create a file with name firstprogram.ts
+console.log("Hello worlds")
+
+7. install ts-node on your system
+  -> npm install -D ts-node typescript @types/node
+
+8. execute your firstprogram.ts file with below command
+  -> node firstprogram.ts
