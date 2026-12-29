@@ -1,0 +1,23 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run active TypeScript file",
+      "type": "process",
+      "command": "npm",
+      "args": [
+        "--prefix",
+        "${workspaceFolder}\\AjithN\\TypeScriptPractice",
+        "exec",
+        "--",
+        "ts-node",
+        "${file}"
+      ],
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}
