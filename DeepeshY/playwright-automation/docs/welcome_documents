@@ -11,7 +11,8 @@ Inside that directory, you can run several commands:
 
   npx playwright test example
     Runs the tests in a specific file.
-
+await page.getByRole('link', { name: 'Automation Practice Page', exact: true }).click();
+await page.getByRole('textbox', { name: await page.getByRole('textbox', { name: 'Enter password' }).click();'Enter password' }).click();
   npx playwright test --debug
     Runs the tests in debug mode.
     -> npx playwright test  playwright_codegen.spec.ts --debug

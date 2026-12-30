@@ -1,0 +1,23 @@
+There are two types of XPath. 
+1. Absolute XPath : this XPath follows the complete DOM structure to identify the element. 
+    e.g.  -> /html/body/div[1]/div/div/main/article/div/div[1]/section[1]/input[1]
+
+
+2. Relative XPath : XPath helps us to identify the element with the attribute value. 
+    e.g.     //tagname[@attribute='value']
+          -> //input[@placeholder="Enter username"]
+          -> //input[@id='password']
+
+Relative XPath Method:
+   1. text method : method helps us to identify the element by text name. 
+       e.g. //tagname[text()='text value']
+       -> //label[text()='Male']
+       -> //label[text()='Selenium']
+
+   2. contains method : this method helps us to identify the element by partial text name or partial attribute value. 
+      e.g. //tagname[contains(text(), 'partial text')]
+      // We have multiple matching elements, then we can use indexing to identify the unique element. 
+      ->  (//a[contains(text(), "Dummy E-commerce Website")])[2]
+
+      e.g. //tagname[contains(@attribute, 'partial attribute')]
+      -> //ul[@class='sub-menu']//a[contains(text(), 'Insurance Website')]
